@@ -1,0 +1,147 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html, body {
+  height: 100%;
+}
+
+body {
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+  background: #f4f6f8;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+}
+
+.page {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.showcase {
+  width: 500px;
+  height: 600px;
+  background: linear-gradient(180deg, #e9e0ff, #f7eefc);
+  border-radius: 28px;
+  padding: 28px;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.12);
+  border: 1px solid rgba(0, 0, 0, 0.06);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+}
+
+.product-image-wrap {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 8px;
+}
+
+.product-image {
+  max-width: 320px;
+  width: 70%;
+  height: auto;
+  border-radius: 12px;
+  background: #fff;
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.08);
+  object-fit: contain;
+}
+
+.product-info {
+  width: 100%;
+  text-align: center;
+  padding: 6px 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  align-items: center;
+  justify-content: flex-start;
+}
+
+.product-title {
+  font-size: 20px;
+  color: #2b1a38;
+  font-weight: 700;
+}
+
+/* Flipkart Assured Logo */
+.assured-logo {
+  width: 90px;
+  height: auto;
+  margin-top: -5px;
+}
+
+.product-desc {
+  font-size: 14px;
+  color: #6c5f72;
+  line-height: 1.4;
+  max-width: 440px;
+}
+
+.product-meta {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 0 18px;
+}
+
+.price {
+  font-size: 22px;
+  font-weight: 800;
+  color: #23112a;
+}
+
+.price .old {
+  font-size: 14px;
+  font-weight: 600;
+  color: #9a8fa6;
+  margin-left: 8px;
+  text-decoration: line-through;
+}
+
+.cta {
+  background: #5b3db6;
+  color: #fff;
+  border: none;
+  padding: 12px 18px;
+  border-radius: 10px;
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: 0 6px 14px rgba(91, 61, 182, 0.18);
+}
+
+.cta:active {
+  transform: translateY(1px);
+}
+
+@media (max-width: 520px) {
+  .showcase {
+    width: 92vw;
+    height: auto;
+    padding: 18px;
+  }
+
+  .product-image {
+    width: 85%;
+  }
+
+  .product-meta {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .price {
+    font-size: 20px;
+  }
+}
